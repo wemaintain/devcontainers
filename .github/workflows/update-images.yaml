@@ -2,8 +2,6 @@ name: Update images
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "25 0 * * *" # at 00:25 UTC
 
 jobs:
   setup:
