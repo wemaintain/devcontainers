@@ -1,9 +1,9 @@
 {
   "features": {
     "ghcr.io/lifadev/devcontainers/features/aws2": {
-      "version": "2026.9.12",
-      "resolved": "ghcr.io/lifadev/devcontainers/features/aws2@sha256:3fd11607ea10c88057b4ad3710971181edc9cdb078099067d05b6c7d3054290f",
-      "integrity": "sha256:3fd11607ea10c88057b4ad3710971181edc9cdb078099067d05b6c7d3054290f"
+      "version": "2026.10.27",
+      "resolved": "ghcr.io/lifadev/devcontainers/features/aws2@sha256:13d0c4f76ab31f149896ed54f926676895f96fd0b47004a87a07f9f8a6c9abee",
+      "integrity": "sha256:13d0c4f76ab31f149896ed54f926676895f96fd0b47004a87a07f9f8a6c9abee"
     },
     "ghcr.io/lifadev/devcontainers/features/base": {
       "version": "2025.4.12",
@@ -21,24 +21,24 @@
       "integrity": "sha256:ee97423622b3931d1ef48e5ed54d2b4cd3c3dc07cc6a3462e13acdf9466b9fcd"
     },
     "ghcr.io/lifadev/devcontainers/features/starship": {
-      "version": "2026.6.28",
-      "resolved": "ghcr.io/lifadev/devcontainers/features/starship@sha256:b07bf32d00198f6e88314bd97bed2a9cafc45eea90971ccef072f15ed8a098dc",
-      "integrity": "sha256:b07bf32d00198f6e88314bd97bed2a9cafc45eea90971ccef072f15ed8a098dc"
+      "version": "2026.10.25",
+      "resolved": "ghcr.io/lifadev/devcontainers/features/starship@sha256:7ab791440e6d7ccc92e0b48339ce09a57d3bf67d9653ec4ee61e850dbe70f0bd",
+      "integrity": "sha256:7ab791440e6d7ccc92e0b48339ce09a57d3bf67d9653ec4ee61e850dbe70f0bd"
     },
     "ghcr.io/wemaintain/devcontainers/features/git": {
-      "version": "2026.4.20",
-      "resolved": "ghcr.io/wemaintain/devcontainers/features/git@sha256:3ddd3789fe4cb64012e23a08d96a4cb73fa01b6e272e1ce735a6b8d467965067",
-      "integrity": "sha256:3ddd3789fe4cb64012e23a08d96a4cb73fa01b6e272e1ce735a6b8d467965067"
+      "version": "2026.12.18",
+      "resolved": "ghcr.io/wemaintain/devcontainers/features/git@sha256:716214f143f98a6a06927e31c77d7fbaaff5317c3320ef972170c50c9a934918",
+      "integrity": "sha256:716214f143f98a6a06927e31c77d7fbaaff5317c3320ef972170c50c9a934918"
     },
     "ghcr.io/wemaintain/devcontainers/features/helm": {
-      "version": "2026.9.13",
-      "resolved": "ghcr.io/wemaintain/devcontainers/features/helm@sha256:a9d42a9a4efebf67ad43c76027dcbc1c952ebf2f826dd16e9c6d1ecd49997ba8",
-      "integrity": "sha256:a9d42a9a4efebf67ad43c76027dcbc1c952ebf2f826dd16e9c6d1ecd49997ba8"
+      "version": "2026.12.18",
+      "resolved": "ghcr.io/wemaintain/devcontainers/features/helm@sha256:85b8afa29866aa12cfec8669ee383831fa931d0748ed0b2328c6bce6a5be0b4d",
+      "integrity": "sha256:85b8afa29866aa12cfec8669ee383831fa931d0748ed0b2328c6bce6a5be0b4d"
     },
     "ghcr.io/wemaintain/devcontainers/features/kube": {
-      "version": "2026.8.26",
-      "resolved": "ghcr.io/wemaintain/devcontainers/features/kube@sha256:156c9cd99ab696dfe951075a51a0ba7471e20baf89363d14a958cb81f3e5f62d",
-      "integrity": "sha256:156c9cd99ab696dfe951075a51a0ba7471e20baf89363d14a958cb81f3e5f62d"
+      "version": "2026.12.18",
+      "resolved": "ghcr.io/wemaintain/devcontainers/features/kube@sha256:c7c25afe260c6ef3aad5783a2904d30800d84c4ece23782304a5809c9678eb47",
+      "integrity": "sha256:c7c25afe260c6ef3aad5783a2904d30800d84c4ece23782304a5809c9678eb47"
     }
   }
 }
