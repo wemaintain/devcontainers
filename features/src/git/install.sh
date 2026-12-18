@@ -20,7 +20,8 @@ EXPECTED_VERSION=$(dc_version git)
 SRCDIR=$(mktemp -d /tmp/git.XXXXXXXX)
 tar --extract --file $PACKAGE --strip-components 1 --directory "$SRCDIR"
 
-make -C "$SRCDIR" prefix=/opt sysconfdir=/etc -j"$(nproc)" install
+# NO_RUST: git >= 2.56 builds Rust code by default (cargo required); mandatory from git 3.0
+make -C "$SRCDIR" prefix=/opt sysconfdir=/etc NO_RUST=1 -j"$(nproc)" install
 
 mkdir -p /usr/local/share/devcontainer-features
 echo "$EXPECTED_VERSION" >/usr/local/share/devcontainer-features/git-version
