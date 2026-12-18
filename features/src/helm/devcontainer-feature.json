@@ -1,7 +1,7 @@
 {
   "id": "helm",
   "name": "helm",
-  "version": "2026.12.4",
+  "version": "2026.12.18",
   "containerEnv": {
     "HELM_PLUGINS": "/opt/helm/plugins"
   },
@@ -11,19 +11,19 @@
       "dependencies": [
         {
           "name": "helm",
-          "version": "3.22.1",
+          "version": "3.22.2",
           "hint": "tags/v3\\.[0-9]+\\.[0-9]+",
           "repository": "github.com/helm/helm",
           "artifacts": [
             {
               "architecture": "amd64",
               "url": "https://get.helm.sh/helm-v${VERSION}-linux-amd64.tar.gz",
-              "checksum": "896cf63684a42a723d61c980369d6e588330927deb13676ca0d85006dd6da0ea"
+              "checksum": "ceb5ab7ba9f8e973a79c23fe68b5932dbf4f943cb2de0679aaf54e68794a9ffd"
             },
             {
               "architecture": "arm64",
               "url": "https://get.helm.sh/helm-v${VERSION}-linux-arm64.tar.gz",
-              "checksum": "4c29e286b279d170fa048ddfc3e4e83dcd069ca9c52102766ba672d7149e694d"
+              "checksum": "1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d"
             }
           ]
         },
@@ -47,19 +47,19 @@
         },
         {
           "name": "helmfile",
-          "version": "1.8.6",
+          "version": "1.9.0",
           "hint": "releases/v[0-9]+.*",
           "repository": "github.com/helmfile/helmfile",
           "artifacts": [
             {
               "architecture": "amd64",
               "url": "https://github.com/helmfile/helmfile/releases/download/v${VERSION}/helmfile_${VERSION}_linux_amd64.tar.gz",
-              "checksum": "2018c1c2a9a5f113f298565ad65199bde2a9c8f9b417a5237d998e55a8fd157b"
+              "checksum": "8508bb7791ec5e934810f41f5d4919677819723499153245d182294c103ba563"
             },
             {
               "architecture": "arm64",
               "url": "https://github.com/helmfile/helmfile/releases/download/v${VERSION}/helmfile_${VERSION}_linux_arm64.tar.gz",
-              "checksum": "99badd01aeff4e0478e925f2d10c3307a4e9ce0630033c4a77629bdcaf27760d"
+              "checksum": "4cc00f45bfab617804d442c157e9c1cf302ec762508316d2108e501717390aec"
             }
           ]
         }
